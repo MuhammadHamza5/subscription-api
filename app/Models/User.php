@@ -9,6 +9,8 @@ use Illuminate\Notifications\Notifiable;
 
 class User extends Authenticatable
 {
+        protected $guarded = ['id'];
+
     use HasFactory, Notifiable;
 
     /**
